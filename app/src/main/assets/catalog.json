@@ -802,6 +802,14 @@
       "minAge": 7
     },
     {
+      "id": 1561322970,
+      "title": "Qui a inventé ?",
+      "author": "Images Doc",
+      "feedUrl": "https://feed.ausha.co/ygdr9TNV059K",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/91/b6/fa/91b6fad3-326e-8ced-7097-2bd85d52469c/mza_11806122051624776199.jpeg/600x600bb.jpg",
+      "minAge": 7
+    },
+    {
       "id": 1868638179,
       "title": "Bigre !",
       "author": "Clémence de Moulins-Vaute",
@@ -848,6 +856,15 @@
       "feedUrl": "https://feed.ausha.co/brMVns3p87Ga",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/da/9d/18/da9d1878-4f57-80d2-4255-7d94c0633220/mza_12131011002276250189.jpeg/600x600bb.jpg",
       "minAge": 7
+    },
+    {
+      "id": 1574084044,
+      "title": "Petit Vulgaire",
+      "author": "Marine Baousson",
+      "feedUrl": "https://feeds.acast.com/public/shows/c77a97df-0a1c-4600-921c-c3e87b6486cd",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/06/cd/08/06cd0862-1f34-6aac-e3bc-ad38cd164537/mza_10130818871363080270.jpeg/600x600bb.jpg",
+      "minAge": 7,
+      "indicativeAgeSource": "RTBF, CitizenKid"
     },
     {
       "id": 9003776508911,
@@ -920,6 +937,15 @@
       "feedUrl": "https://feeds.audiomeans.fr/feed/7ea66190-a1ee-4aaa-b90f-86c7e7a62927.xml",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/fc/f4/51fcf434-4dff-412e-573d-7046a8dbf48f/mza_6227808971825714131.jpg/600x600bb.jpg",
       "minAge": 8
+    },
+    {
+      "id": 1479198522,
+      "title": "KIDICO",
+      "author": "Studio Kodomo",
+      "feedUrl": "https://feeds.360.audion.fm/HkJKt6FXryJHx5DFovmR9",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/df/d0/6bdfd038-e0a4-8b13-a215-56ffa8daf227/mza_9192575726453412981.jpg/600x600bb.jpg",
+      "minAge": 8,
+      "indicativeAgeSource": "lvdt.audio"
     },
     {
       "id": 1718090042,
