@@ -38,6 +38,8 @@
         <item quantity="other">Dès %1$d ans</item>
     </plurals>
     <string name="catalog_no_result">Aucun podcast ne correspond à ces critères.</string>
+    <string name="age_indicative">indicatif</string>
+    <string name="catalog_indicative_age_note">Âge « indicatif » : l’éditeur du podcast n’annonce pas d’âge ; celui affiché est conseillé par %1$s.</string>
     <string name="add_rss">Ajouter un flux RSS</string>
     <string name="add_rss_explanation">Colle ici l’adresse du flux RSS du podcast à ajouter.</string>
     <string name="rss_url_label">Adresse du flux RSS</string>

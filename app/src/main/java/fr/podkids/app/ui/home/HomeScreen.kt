@@ -1,5 +1,6 @@
 package fr.podkids.app.ui.home
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -220,6 +221,8 @@ fun PodcastTile(
     subtitle: String? = null,
     /** Pastille affichée sur la pochette (âge conseillé dans le catalogue). */
     badge: String? = null,
+    /** Seconde ligne de la pastille (« indicatif ») : la pastille passe alors en style contour. */
+    badgeNote: String? = null,
 ) {
     Column(
         modifier = Modifier
@@ -235,20 +238,31 @@ fun PodcastTile(
                     .aspectRatio(1f),
             )
             if (badge != null) {
+                // Âge annoncé par l'éditeur : pastille pleine. Âge indicatif : pastille claire à contour,
+                // avec une seconde ligne qui le précise.
+                val outlined = badgeNote != null
                 Surface(
-                    color = MaterialTheme.colorScheme.tertiary,
-                    contentColor = MaterialTheme.colorScheme.onTertiary,
-                    shape = CircleShape,
+                    color = if (outlined) MaterialTheme.colorScheme.surface else MaterialTheme.colorScheme.tertiary,
+                    contentColor = if (outlined) MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.onTertiary,
+                    border = if (outlined) BorderStroke(1.5.dp, MaterialTheme.colorScheme.tertiary) else null,
+                    shape = if (outlined) MaterialTheme.shapes.medium else CircleShape,
                     modifier = Modifier
                         .align(Alignment.TopStart)
                         .padding(6.dp),
                 ) {
-                    Text(
-                        text = badge,
-                        style = MaterialTheme.typography.labelMedium,
-                        fontWeight = FontWeight.Bold,
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
-                    )
+                    ) {
+                        Text(
+                            text = badge,
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.Bold,
+                        )
+                        if (badgeNote != null) {
+                            Text(text = badgeNote, style = MaterialTheme.typography.labelSmall)
+                        }
+                    }
                 }
             }
         }

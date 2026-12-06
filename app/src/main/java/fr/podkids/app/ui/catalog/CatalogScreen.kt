@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.text.KeyboardActions
@@ -148,8 +149,21 @@ fun CatalogScreen(
                                 subtitle = podcast.author,
                                 imageUrl = podcast.artworkUrl,
                                 badge = pluralStringResource(R.plurals.age_from, podcast.minAge, podcast.minAge),
+                                badgeNote = if (podcast.isAgeIndicative) stringResource(R.string.age_indicative) else null,
                                 onClick = { onOpen(podcast) },
                             )
+                        }
+                        // Explication des âges indicatifs, avec les médias cités, sous la dernière ligne.
+                        val sources = Catalog.indicativeAgeSources(state.results)
+                        if (sources.isNotEmpty()) {
+                            item(key = "indicative-age-note", span = { GridItemSpan(maxLineSpan) }) {
+                                Text(
+                                    text = stringResource(R.string.catalog_indicative_age_note, sources.toFrenchList()),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.padding(horizontal = 4.dp, vertical = 8.dp),
+                                )
+                            }
                         }
                     }
                 }
@@ -252,6 +266,10 @@ private fun AgeSelector(selected: Set<Int>, onToggle: (Int) -> Unit) {
 }
 
 private const val AGES_PER_ROW = 5
+
+/** « A », « A et B », « A, B et C ». */
+private fun List<String>.toFrenchList(): String =
+    if (size <= 1) joinToString() else dropLast(1).joinToString(", ") + " et " + last()
 
 @Composable
 private fun AddRssDialog(onDismiss: () -> Unit, onConfirm: (String) -> Unit) {

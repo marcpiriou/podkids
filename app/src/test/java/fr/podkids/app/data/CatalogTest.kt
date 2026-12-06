@@ -87,6 +87,32 @@ class CatalogTest {
         assertEquals(listOf(1L), Catalog.parse(json).map { it.id })
     }
 
+    @Test
+    fun `l'age indicatif et le media qui le conseille sont lus depuis le fichier`() {
+        val json = """
+            {"podcasts": [
+              {"id": 1, "title": "Âge éditeur", "author": "A", "feedUrl": "https://example.org/a.xml", "minAge": 5},
+              {"id": 2, "title": "Âge indicatif", "author": "B", "feedUrl": "https://example.org/b.xml", "minAge": 6,
+               "indicativeAgeSource": " Télérama "}
+            ]}
+        """.trimIndent()
+        val podcasts = Catalog.parse(json)
+        assertEquals(listOf(null, "Télérama"), podcasts.map { it.indicativeAgeSource })
+        assertEquals(listOf(false, true), podcasts.map { it.isAgeIndicative })
+        assertEquals(listOf(5, 6), podcasts.map { it.minAge })
+    }
+
+    @Test
+    fun `les medias des ages indicatifs sont cites une seule fois`() {
+        val podcasts = listOf(
+            podcast(1, "Âge éditeur", 3),
+            podcast(2, "Premier", 5).copy(indicativeAgeSource = "Télérama"),
+            podcast(3, "Second", 6).copy(indicativeAgeSource = "Slate, Télérama"),
+        )
+        assertEquals(listOf("Télérama", "Slate"), Catalog.indicativeAgeSources(podcasts))
+        assertTrue(Catalog.indicativeAgeSources(podcasts.take(1)).isEmpty())
+    }
+
     /** Contrôle le fichier réellement embarqué dans l'application. */
     @Test
     fun `le catalogue embarque est coherent`() {
@@ -108,6 +134,11 @@ class CatalogTest {
             assertTrue("Âge entre 1 et 12 ans : ${podcast.title}", podcast.minAge in 1..12)
             assertTrue("Auteur renseigné : ${podcast.title}", podcast.author.isNotBlank())
         }
+        // L'âge annoncé par l'éditeur reste la règle, l'âge conseillé par un média l'exception.
+        assertTrue(
+            "Trop d'âges indicatifs",
+            podcasts.count { it.isAgeIndicative } * 4 <= podcasts.size,
+        )
         // Chaque choix d'âge du sélecteur propose au moins un podcast.
         Catalog.AGE_CHOICES.forEach { age ->
             assertTrue("Aucun podcast pour $age ans", podcasts.any { Catalog.ageChoiceOf(it.minAge) == age })

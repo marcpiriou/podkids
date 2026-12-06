@@ -15,9 +15,16 @@ data class CatalogPodcast(
     val author: String,
     val artworkUrl: String?,
     val feedUrl: String,
-    /** Âge minimal annoncé par l'éditeur du podcast. */
+    /** Âge minimal annoncé par l'éditeur du podcast, ou à défaut conseillé par [indicativeAgeSource]. */
     val minAge: Int,
-)
+    /**
+     * Média qui conseille l'âge quand l'éditeur n'en annonce pas (« Télérama », « Slate »…) : l'âge est
+     * alors seulement indicatif. null = âge annoncé par l'éditeur.
+     */
+    val indicativeAgeSource: String? = null,
+) {
+    val isAgeIndicative: Boolean get() = indicativeAgeSource != null
+}
 
 /**
  * Catalogue de podcasts pour enfants, sélectionné à la main et embarqué dans l'application
@@ -64,9 +71,17 @@ object Catalog {
                 artworkUrl = item.optString("artworkUrl").trim().ifEmpty { null },
                 feedUrl = feedUrl,
                 minAge = minAge,
+                indicativeAgeSource = item.optString("indicativeAgeSource").trim().ifEmpty { null },
             )
         }.distinctBy { it.feedUrl }
     }
+
+    /** Médias cités pour les âges indicatifs de [podcasts], sans doublon, dans l'ordre d'apparition. */
+    fun indicativeAgeSources(podcasts: List<CatalogPodcast>): List<String> =
+        podcasts.mapNotNull { it.indicativeAgeSource }
+            .flatMap { sources -> sources.split(',').map { it.trim() } }
+            .filter { it.isNotEmpty() }
+            .distinct()
 
     /**
      * Filtre le catalogue en conservant l'ordre du fichier (du plus jeune âge au plus élevé).

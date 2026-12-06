@@ -47,8 +47,12 @@ Il ne contient que des podcasts francophones destinés aux enfants. Chaque entr�
 - `minAge` : l'âge minimal **annoncé par l'éditeur** du podcast : dans la description de son flux (à
   défaut dans celle de ses épisodes, en retenant alors l'âge le plus élevé pour couvrir tous les épisodes),
   dans le livret « podcasts enfants », l'étiquette d'âge ou la rubrique « À partir de N ans » des pages
-  officielles (Radio France), ou dans une déclaration publique de sa production. Un podcast sans âge
-  annoncé n'est pas retenu.
+  officielles (Radio France), ou dans une déclaration publique de sa production.
+- `indicativeAgeSource` (facultatif) : quand l'éditeur n'annonce aucun âge, un podcast peut être retenu avec
+  l'âge conseillé par un média de référence indépendant (presse, guide culturel, institution publique), dont
+  le nom figure dans ce champ ; en cas de désaccord entre médias, l'âge le plus élevé est retenu. Le
+  catalogue affiche alors une pastille « indicatif » et cite ces médias en bas de liste. Un podcast sans
+  âge annoncé ni conseillé n'est pas retenu.
 - `feedUrl` et `artworkUrl` : le flux RSS public et la pochette. Pour Radio France (France Inter, France
   Musique, France Culture, franceinfo, FIP, ICI), il s'agit des flux officiels `radiofrance-podcast.net`
   référencés sur la page de chaque émission.
