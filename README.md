@@ -44,9 +44,11 @@ Application Android de podcasts pour enfants : simple, colorée, pensée pour ê
 Le catalogue est une sélection manuelle embarquée dans l'application : `app/src/main/assets/catalog.json`.
 Il ne contient que des podcasts francophones destinés aux enfants. Chaque entrée porte :
 
-- `minAge` : l'âge minimal **annoncé par l'éditeur** du podcast : dans la description de son flux, à
-  défaut dans le livret « podcasts enfants » ou l'étiquette d'âge de la page officielle (Radio France), ou
-  dans une déclaration publique de sa production. Un podcast sans âge annoncé n'est pas retenu.
+- `minAge` : l'âge minimal **annoncé par l'éditeur** du podcast : dans la description de son flux (à
+  défaut dans celle de ses épisodes, en retenant alors l'âge le plus élevé pour couvrir tous les épisodes),
+  dans le livret « podcasts enfants », l'étiquette d'âge ou la rubrique « À partir de N ans » des pages
+  officielles (Radio France), ou dans une déclaration publique de sa production. Un podcast sans âge
+  annoncé n'est pas retenu.
 - `feedUrl` et `artworkUrl` : le flux RSS public et la pochette. Pour Radio France (France Inter, France
   Musique, France Culture, franceinfo, FIP, ICI), il s'agit des flux officiels `radiofrance-podcast.net`
   référencés sur la page de chaque émission.

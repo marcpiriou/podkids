@@ -10,6 +10,14 @@
       "minAge": 1
     },
     {
+      "id": 1603395729,
+      "title": "1 histoire tous les soirs",
+      "author": "Remi et Charlotte",
+      "feedUrl": "https://anchor.fm/s/7adfc74c/podcast/rss",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/c5/75/51/c57551cd-2325-f35b-a2da-273524ddc84b/mza_13404394541182476960.jpg/600x600bb.jpg",
+      "minAge": 1
+    },
+    {
       "id": 9001598635605,
       "title": "Histoires de doudou (Toudou)",
       "author": "France Inter",
@@ -31,6 +39,14 @@
       "author": "Romain Baousson",
       "feedUrl": "https://feeds.acast.com/public/shows/62b59c55442a810014be5b51",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/ab/86/58/ab8658ad-839a-d31c-5504-c8a66f5c723c/mza_4403129194980188073.jpeg/600x600bb.jpg",
+      "minAge": 2
+    },
+    {
+      "id": 6780658222,
+      "title": "Tilibou",
+      "author": "Tilibou",
+      "feedUrl": "https://podcasts.tilibou.com/fr.xml",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/38/ca/e138cad5-ddc0-5235-dca8-910ef29c93cf/mza_15946338225172789259.jpeg/600x600bb.jpg",
       "minAge": 2
     },
     {
@@ -71,6 +87,14 @@
       "author": "France Musique",
       "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_b74c0784-60e1-4d07-a52d-dd62b17ab3e9.xml",
       "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2022/05/b54c2fa9-608c-4e37-8166-fb0748e52363/1400x1400_sc_fm-octaveetmelo-vignette-3000x3000px.jpg?1794727958451",
+      "minAge": 3
+    },
+    {
+      "id": 9001974610834,
+      "title": "Les Émotions",
+      "author": "France Musique",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_2b6846b9-6392-4080-90c3-3d8e65e1b126.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2026/03/1fedf8d2-7955-401a-b432-095616fafad0/1400x1400_sc_fm-lesemotions-generique-3000x3000.jpg?1796539927815",
       "minAge": 3
     },
     {
@@ -266,6 +290,22 @@
       "minAge": 3
     },
     {
+      "id": 1507394202,
+      "title": "Les petites histoires de Monsieur Valogne",
+      "author": "Monsieur Valogne",
+      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:807497137/sounds.rss",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/22/35/8f/22358f75-8fca-a8dc-7620-4245e213faea/mza_3074279408362264351.jpg/600x600bb.jpg",
+      "minAge": 3
+    },
+    {
+      "id": 1505722442,
+      "title": "Pap et Chouq",
+      "author": "Pap et Chouq",
+      "feedUrl": "https://feed.ausha.co/brYN8cg3vd6g",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/70/bd/fa/70bdfa3e-883b-ad02-c320-2359cf9dabbb/mza_13794655221611318772.jpeg/600x600bb.jpg",
+      "minAge": 3
+    },
+    {
       "id": 9002193875464,
       "title": "L'Oreille en colimaçon",
       "author": "France Musique",
@@ -279,6 +319,22 @@
       "author": "Engle",
       "feedUrl": "https://feeds.audiomeans.fr/feed/43a20778-d78d-4bfd-8926-38f3e261d539.xml",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6d/b3/11/6db31150-647e-0e7a-acc5-c25e4b1f3846/mza_1612010984953943664.jpg/600x600bb.jpg",
+      "minAge": 4
+    },
+    {
+      "id": 1752449097,
+      "title": "Bonjour MARLO",
+      "author": "Marguerite van Roosendaal et Louise Fruchard",
+      "feedUrl": "https://feed.ausha.co/2rm35sdgXqKw",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/3f/8e/4e3f8e18-4e03-0072-801f-b8a5b7a36513/mza_10597370013700532150.jpeg/600x600bb.jpg",
+      "minAge": 4
+    },
+    {
+      "id": 1656681658,
+      "title": "Abracada'Grand",
+      "author": "Abracada'Grand",
+      "feedUrl": "https://feed.ausha.co/brwQx7sKlaw5",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/35/2c/21352c0c-a3c3-20c2-5e0e-0d1f8359f446/mza_12208698108659368765.jpeg/600x600bb.jpg",
       "minAge": 4
     },
     {
@@ -354,6 +410,14 @@
       "minAge": 5
     },
     {
+      "id": 1858977169,
+      "title": "Contes et légendes de Wallonie",
+      "author": "RTBF",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/65655bf6-c9af-44c6-b62f-72696f39d73d.xml",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/5b/82/8b5b8284-a310-a067-210f-fea71c62c9db/mza_16265312508291006407.jpg/600x600bb.jpg",
+      "minAge": 5
+    },
+    {
       "id": 1511628382,
       "title": "Le Petit Bouquineur",
       "author": "Le Petit Bouquineur",
@@ -367,6 +431,14 @@
       "author": "Institut du Cerveau",
       "feedUrl": "https://feeds.podcastics.com/podcastics/podcasts/rss/4152_433e86a1256cf59bc9f53f513aeeaf32.rss",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/11/cc/f8/11ccf8a5-2ac5-0167-798f-0d3a691aa8ff/mza_18127423210376210803.png/600x600bb.jpg",
+      "minAge": 5
+    },
+    {
+      "id": 6814597220,
+      "title": "Tiens donc !",
+      "author": "Romain Jubert",
+      "feedUrl": "https://feed.ausha.co/veP74uA9Wadn",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fe/94/0f/fe940f85-de32-f69c-6b90-dd6a84e3e557/mza_14551578575921905960.jpeg/600x600bb.jpg",
       "minAge": 5
     },
     {
@@ -415,6 +487,22 @@
       "author": "France Musique",
       "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_493bab46-b04e-4f3b-a705-3b11d0fd61d8.xml",
       "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2024/08/f24dec06-c3ca-4a63-b2f9-8d10b78c16df/1400x1400_sc_zintrus-generique.jpg?1794730338657",
+      "minAge": 6
+    },
+    {
+      "id": 9001503900048,
+      "title": "franceinfo junior livres",
+      "author": "franceinfo",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_996e2fb0-e15d-41c1-a57f-270575ead4d5.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production/2021/11/b1728745-f4e9-4e27-b0aa-b7480b627ccd/1400x1400_franceinfo-junior-livres-2.jpg?1796521622809",
+      "minAge": 6
+    },
+    {
+      "id": 9003354916607,
+      "title": "L'Amérique pour les kids",
+      "author": "France Inter",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_b2ad2df8-3685-4f98-874c-999fe900f446.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2024/10/f359cc05-a349-4954-9b98-cb1af9b330c3/1400x1400_sc_lameriquepourleskids.jpg?1796502938024",
       "minAge": 6
     },
     {
@@ -482,6 +570,22 @@
       "minAge": 6
     },
     {
+      "id": 1810473540,
+      "title": "La bulle enchantée",
+      "author": "Sandra Ambos",
+      "feedUrl": "https://feed.ausha.co/om9J0trgLZ8r",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/19/a4/7c/19a47c6d-2303-c1cc-e049-a9df47a592aa/mza_11015443030792134094.jpeg/600x600bb.jpg",
+      "minAge": 6
+    },
+    {
+      "id": 1811324027,
+      "title": "Les Contes de Fifi",
+      "author": "MusiCocoon (Philippe Malempré)",
+      "feedUrl": "https://anchor.fm/s/1040a4254/podcast/rss",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/b7/e7/83b7e746-fc53-ff6d-62ac-3a5efe4aa776/mza_12417309454736747185.jpg/600x600bb.jpg",
+      "minAge": 6
+    },
+    {
       "id": 6808303424,
       "title": "Un enfant, une histoire",
       "author": "Pauline P.",
@@ -514,6 +618,14 @@
       "minAge": 6
     },
     {
+      "id": 1848513420,
+      "title": "Les petites histoires de Naïla",
+      "author": "Les petites histoires de Naïla",
+      "feedUrl": "https://feeds.acast.com/public/shows/68e4ecdfaa65ff9b0388487d",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ef/f8/c0/eff8c0fc-19b7-fd73-c846-ff3c3b7c06a7/mza_6344448179630399481.jpeg/600x600bb.jpg",
+      "minAge": 6
+    },
+    {
       "id": 9002928256791,
       "title": "Les Odyssées",
       "author": "France Inter",
@@ -527,6 +639,14 @@
       "author": "France Musique",
       "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_5c8b5647-1f5f-40fa-8c73-75af4d88e69b.xml",
       "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2024/12/21749acc-5c33-45d6-b2be-1bda63f00a36/1400x1400_sc_le-journal-intime-de.jpg?1794768212900",
+      "minAge": 7
+    },
+    {
+      "id": 9003131898253,
+      "title": "Le confin des contes",
+      "author": "ICI",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_26d913b8-ca57-4e60-94a6-466589d2ebbd.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/06/21d7df07-334d-4dd0-9192-1f7b7e353c00/1400x1400_sc_sc_sc_carre.jpg?1796524538348",
       "minAge": 7
     },
     {
@@ -578,6 +698,14 @@
       "minAge": 7
     },
     {
+      "id": 1877075270,
+      "title": "Manneken et les inventions belges",
+      "author": "RTBF",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/ee3dc643-c575-4b7f-8781-ec15aced50a0.xml",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/83/f2/fd83f2a2-c57f-2294-7f06-fd7f0edd40de/mza_6306466557930593274.jpg/600x600bb.jpg",
+      "minAge": 7
+    },
+    {
       "id": 1880986206,
       "title": "Le Cristal du Temps",
       "author": "Iris & Lilas",
@@ -607,6 +735,14 @@
       "author": "Milan, Grand Palais RMN, Universcience",
       "feedUrl": "https://feed.ausha.co/b3PQqSadXd3L",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/dd/b6/09ddb6e2-c8c1-4564-648e-b4d3b5e5f2cd/mza_2078411327141228863.jpeg/600x600bb.jpg",
+      "minAge": 7
+    },
+    {
+      "id": 1874228922,
+      "title": "Dino sciences",
+      "author": "RTS",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/517674f8-261c-42b2-b587-7a0006c9fda2.xml",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a3/60/ca/a360cad7-9250-6cdb-938e-42b559858917/mza_7157386586861614361.jpg/600x600bb.jpg",
       "minAge": 7
     },
     {
@@ -658,6 +794,14 @@
       "minAge": 8
     },
     {
+      "id": 1896894432,
+      "title": "Le Club Alpha",
+      "author": "Clémence de Callataÿ",
+      "feedUrl": "https://feed.ausha.co/gz8dXhGX9xv1",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/02/c7/0902c779-167f-8e0c-f2cf-9f84cb920c9a/mza_7107206493898771331.jpeg/600x600bb.jpg",
+      "minAge": 8
+    },
+    {
       "id": 1561941208,
       "title": "Nouvelles Héroïnes",
       "author": "Céline Steyer",
@@ -671,6 +815,14 @@
       "author": "Billy the cast",
       "feedUrl": "https://feeds.audiomeans.fr/feed/7ea66190-a1ee-4aaa-b90f-86c7e7a62927.xml",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/fc/f4/51fcf434-4dff-412e-573d-7046a8dbf48f/mza_6227808971825714131.jpg/600x600bb.jpg",
+      "minAge": 8
+    },
+    {
+      "id": 1718090042,
+      "title": "Parce que",
+      "author": "Yseult Théraulaz",
+      "feedUrl": "https://anchor.fm/s/edc4d130/podcast/rss",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/bd/4b/11bd4ba1-cab7-63a1-8d1f-7d9dd49df759/mza_2081796848045350917.jpg/600x600bb.jpg",
       "minAge": 8
     },
     {
@@ -698,6 +850,14 @@
       "minAge": 9
     },
     {
+      "id": 9004213777568,
+      "title": "Les Maléfiques",
+      "author": "ICI",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_d86db6cb-1f64-4308-88f3-aaec93320341.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2026/04/5328f945-7ed1-496d-97ea-4f929b488f28/1400x1400_sc_ici-lesmalefiques-3000x3000.jpg?1796583809735",
+      "minAge": 9
+    },
+    {
       "id": 9001447453722,
       "title": "Les aventures du professeur Caillou",
       "author": "France Inter",
@@ -706,11 +866,27 @@
       "minAge": 9
     },
     {
+      "id": 9003494941392,
+      "title": "Mission Poséidon",
+      "author": "France Inter",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_94a3f8e5-2409-425c-9980-27dbcf69ce33.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2023/09/7088bb2e-72c4-4a76-9e99-a37cdeddd68f/1400x1400_sc_sc_fi-poseidon-3000x3000-okv2.jpg?1796584296287",
+      "minAge": 9
+    },
+    {
       "id": 9004139471578,
       "title": "Les explorateurs de l'Univers",
       "author": "France Inter",
       "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_ac741429-ff3b-494f-ae1a-ec4eeb47db35.xml",
       "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2025/10/db88ac5f-5014-4d3c-a260-7df44d6ffa0c/1400x1400_sc_carre-lexplorateurslunivers.jpg?1794766745566",
+      "minAge": 9
+    },
+    {
+      "id": 9000926713517,
+      "title": "Président c'est comment ?",
+      "author": "France Inter",
+      "feedUrl": "https://radiofrance-podcast.net/podcast09/podcast_06a87c70-ceac-467c-a285-4b0e5d8499ab.xml",
+      "artworkUrl": "https://www.radiofrance.fr/s3/cruiser-production-eu3/2022/02/0749efc7-6f20-4ff8-a526-68de31b5e377/1400x1400_sc_fi-president-vignette-3000x3000ok.jpg?1796512872187",
       "minAge": 9
     },
     {
