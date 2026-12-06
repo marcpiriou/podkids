@@ -122,11 +122,27 @@
       "minAge": 3
     },
     {
+      "id": 1570606697,
+      "title": "Wild, le podcast animalier",
+      "author": "Ambre Gaudet",
+      "feedUrl": "https://feeds.acast.com/public/shows/64b6753c923f19001147e161",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/d7/a9/59/d7a959df-d265-f17f-18a7-74e533685c89/mza_2420709160628404557.jpeg/600x600bb.jpg",
+      "minAge": 3
+    },
+    {
       "id": 1659380569,
       "title": "Petit Lapin",
       "author": "Engle",
       "feedUrl": "https://feeds.audiomeans.fr/feed/4c0fae34-f24c-4651-b98d-9dd220de41ea.xml",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dd/aa/10/ddaa1042-c298-fe0a-5b71-ce84b107023d/mza_4551616364892223936.jpg/600x600bb.jpg",
+      "minAge": 3
+    },
+    {
+      "id": 1793335854,
+      "title": "Le Petit Nicolas et autres histoires cultes",
+      "author": "Encore une histoire",
+      "feedUrl": "https://feeds.acast.com/public/shows/679a17e101388342ba90b249",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/e4/d4/5be4d4ed-1c3d-8813-d79c-55316802629e/mza_1168325828037405443.jpeg/600x600bb.jpg",
       "minAge": 3
     },
     {
@@ -162,6 +178,14 @@
       "minAge": 3
     },
     {
+      "id": 1564053797,
+      "title": "Le Chevalier Orange",
+      "author": "Loïc Burlot",
+      "feedUrl": "https://anchor.fm/s/d9326160/podcast/rss",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/25/c0/c7/25c0c70e-8f7f-011e-c8af-3b97043c7760/mza_15752908921987637500.jpeg/600x600bb.jpg",
+      "minAge": 3
+    },
+    {
       "id": 1694538921,
       "title": "Les podcasts Okoo",
       "author": "France Télévisions",
@@ -175,6 +199,14 @@
       "author": "Saint Louis",
       "feedUrl": "https://feed.ausha.co/8R4n3UpXrRpM",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c2/29/19/c22919d9-fadf-6421-ecb2-a6717d948098/mza_15157215656798793640.jpeg/600x600bb.jpg",
+      "minAge": 3
+    },
+    {
+      "id": 1552926556,
+      "title": "Conte-moi la musique",
+      "author": "Philharmonie de Paris",
+      "feedUrl": "https://feeds.megaphone.fm/conte-moi-la-musique",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9e/60/9b/9e609bc3-f258-7f33-8220-12f150f84869/mza_17647632060549170815.jpg/600x600bb.jpg",
       "minAge": 3
     },
     {
@@ -314,6 +346,30 @@
       "minAge": 4
     },
     {
+      "id": 1509423716,
+      "title": "Les Aventures de Rodolphe et Gala",
+      "author": "Cecilia Dorai & Studio Fantask",
+      "feedUrl": "https://feeds.360.audion.fm/leZ_H2YSY_PSThl3IR7-O",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/47/5d/f4/475df4cb-95c4-5333-0ef8-9d570d1812b9/mza_887694063204228900.jpg/600x600bb.jpg",
+      "minAge": 4
+    },
+    {
+      "id": 1798174390,
+      "title": "L'Odyssée de Marguerite",
+      "author": "Chismoute Studio",
+      "feedUrl": "https://feed.ausha.co/XqXrAFK9jWJ7",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/b6/d5/4fb6d556-8a13-beee-0b95-e06688f952d1/mza_4080541190583018391.jpeg/600x600bb.jpg",
+      "minAge": 4
+    },
+    {
+      "id": 1798750944,
+      "title": "Kidikoi et Kiditou",
+      "author": "RTBF",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/ac6e9db0-d7c1-424b-a91e-a021f7d1427a.xml",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3c/4c/6d/3c4c6da4-d802-ecc0-fb24-fa9d85c46ee0/mza_2143636814433299952.jpg/600x600bb.jpg",
+      "minAge": 4
+    },
+    {
       "id": 1659379960,
       "title": "Il était une nouvelle fois",
       "author": "Engle",
@@ -399,6 +455,14 @@
       "author": "Futura",
       "feedUrl": "https://feeds.audiomeans.fr/feed/77ce2d19-11b4-46ce-85b4-078810cb4f4d.xml",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a5/3a/48/a53a4873-6c2d-307c-7f20-99a6ddcc06cf/mza_12455653345460097782.jpg/600x600bb.jpg",
+      "minAge": 5
+    },
+    {
+      "id": 1746516580,
+      "title": "Un jour, une question avec Mimi",
+      "author": "Mimi",
+      "feedUrl": "https://feed.ausha.co/A86x1CDP9W42",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/1b/08/8b1b08a7-c505-7712-cc7c-dd98e4b450d5/mza_15811049731298790436.jpeg/600x600bb.jpg",
       "minAge": 5
     },
     {
@@ -538,11 +602,27 @@
       "minAge": 6
     },
     {
+      "id": 1562382658,
+      "title": "Conte-moi l'aventure !",
+      "author": "Chérie FM",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/2634f188-47a0-48e1-b4ae-0ac360ed3ac3.xml",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/7d/eb/af7deb4a-3938-e75c-9c86-71e419bac6e2/mza_8766820488967422852.jpg/600x600bb.jpg",
+      "minAge": 6
+    },
+    {
       "id": 1509725692,
       "title": "Le Quiz du Petit Quotidien",
       "author": "PlayBac",
       "feedUrl": "https://feed.ausha.co/oadXQcQww82p",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/8c/40/5d/8c405d1f-1864-ef4a-fdda-3d03c41d80c7/mza_8786610072852130034.jpeg/600x600bb.jpg",
+      "minAge": 6
+    },
+    {
+      "id": 1617872799,
+      "title": "Les Contes de mon Vieux Grimoire",
+      "author": "Samuel Genin",
+      "feedUrl": "https://anchor.fm/s/8d2fa1ec/podcast/rss",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource126/v4/fa/2a/ef/fa2aefdc-9b0a-731a-6239-7611eabe7ad3/5d4ec3e2-4983-47ff-a378-521d7a7b5452.png/600x600bb.jpg",
       "minAge": 6
     },
     {
@@ -714,6 +794,14 @@
       "minAge": 7
     },
     {
+      "id": 1725321887,
+      "title": "Le Club de Lulu",
+      "author": "Bayard Jeunesse",
+      "feedUrl": "https://feed.ausha.co/BNjmJIJLMeM4",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0f/09/21/0f09215e-b49b-3e90-9f93-a52eb17529b8/mza_15981642242992386952.jpeg/600x600bb.jpg",
+      "minAge": 7
+    },
+    {
       "id": 1868638179,
       "title": "Bigre !",
       "author": "Clémence de Moulins-Vaute",
@@ -786,6 +874,14 @@
       "minAge": 8
     },
     {
+      "id": 1842294842,
+      "title": "Ariol et les dragons de bibliothèque",
+      "author": "Bayard Jeunesse, BnF",
+      "feedUrl": "https://feed.ausha.co/Bnrz1crVdd1M",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/82/70/14/8270140b-8ee7-a72d-8e0f-6635b67f9311/mza_6410506873909227913.jpeg/600x600bb.jpg",
+      "minAge": 8
+    },
+    {
       "id": 6805886771,
       "title": "Quoi de neuf Billy ?",
       "author": "Billy the cast",
@@ -810,6 +906,14 @@
       "minAge": 8
     },
     {
+      "id": 1836096693,
+      "title": "Sam et les explorateurs du vivant",
+      "author": "La Salamandre",
+      "feedUrl": "https://feed.ausha.co/BQ0qmtnPOdNr",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/b1/31/1db131fe-1375-61da-b36b-22bcce675c3a/mza_10868786480410096090.jpeg/600x600bb.jpg",
+      "minAge": 8
+    },
+    {
       "id": 1616160391,
       "title": "PolitiKids",
       "author": "Billy the cast",
@@ -823,6 +927,14 @@
       "author": "Yseult Théraulaz",
       "feedUrl": "https://anchor.fm/s/edc4d130/podcast/rss",
       "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/bd/4b/11bd4ba1-cab7-63a1-8d1f-7d9dd49df759/mza_2081796848045350917.jpg/600x600bb.jpg",
+      "minAge": 8
+    },
+    {
+      "id": 1755607232,
+      "title": "Polissons",
+      "author": "ARTE Radio",
+      "feedUrl": "https://www.arteradio.com/xml_flux?fluxname=%22Polissons%22",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/52/9f/7f/529f7fc7-aaca-cec2-4c04-bd184d9619ab/mza_766719527772261189.jpg/600x600bb.jpg",
       "minAge": 8
     },
     {
